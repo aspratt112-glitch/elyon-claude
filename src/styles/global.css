@@ -47,6 +47,17 @@
 	--breakpoint-desk: 961px;
 
 	--animate-popup-in: popup-in 0.5s ease both;
+	/* The ribbon track holds two identical halves; shifting by one half loops seamlessly */
+	--animate-ribbon: ribbon 60s linear infinite;
+
+	@keyframes ribbon {
+		from {
+			transform: translateX(-50%);
+		}
+		to {
+			transform: translateX(0);
+		}
+	}
 
 	@keyframes popup-in {
 		from {

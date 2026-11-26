@@ -10,6 +10,10 @@ hero:
     destination into a daily practice.
   ctaLabel: Explore the system
   image: /images/home/hero/image.jpg
+ribbon:
+  - Made in Australia
+  - Scientifically formulated
+  - Easy on the scalp, easy on the senses
 system:
   eyebrow: The system
   heading: Three products. One complete system.

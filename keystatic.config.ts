@@ -105,6 +105,11 @@ export default config({
 					},
 					{ label: 'Hero' },
 				),
+				ribbon: fields.array(fields.text({ label: 'Message' }), {
+					label: 'Ribbon',
+					description: 'Short messages that scroll in a loop across the strip below the hero.',
+					itemLabel: (props) => props.value,
+				}),
 				system: fields.object(
 					{
 						eyebrow: fields.text({ label: 'Label' }),

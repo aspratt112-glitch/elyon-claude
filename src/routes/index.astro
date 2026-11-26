@@ -40,6 +40,25 @@ const products = await getProducts();
 		</div>
 	</section>
 
+	{home.ribbon.length > 0 && (
+		// Scrolls left to right in a loop. Each half repeats the messages enough times to be
+		// wider than any screen, so the track never shows a gap; it holds still for reduced motion.
+		<section class="bg-moss on-dark overflow-hidden py-4" aria-label={home.ribbon.join(', ')}>
+			<div class="flex w-max animate-ribbon motion-reduce:animate-none" aria-hidden="true">
+				{[0, 1].map(() => (
+					<ul class="label flex shrink-0 items-center text-[0.75rem]">
+						{Array.from({ length: 4 }, () => home.ribbon).flat().map((message) => (
+							<li class="flex items-center gap-8 pr-8 whitespace-nowrap">
+								<span>{message}</span>
+								<Monogram class="h-auto w-3 opacity-60" />
+							</li>
+						))}
+					</ul>
+				))}
+			</div>
+		</section>
+	)}
+
 	{/* Hands its bottom spacing to the pillars' fade-in below */}
 	<section class="pt-section pb-space-5" id="system">
 		<div class="wrap">
